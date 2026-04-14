@@ -1,0 +1,11 @@
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\bin\Debug\net8.0\Alunos.Plataforma.Domain.deps.json
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\bin\Debug\net8.0\Alunos.Plataforma.Domain.dll
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\bin\Debug\net8.0\Alunos.Plataforma.Domain.pdb
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\obj\Debug\net8.0\Alunos.Plataforma.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\obj\Debug\net8.0\Alunos.Plataforma.Domain.AssemblyInfoInputs.cache
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\obj\Debug\net8.0\Alunos.Plataforma.Domain.AssemblyInfo.cs
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\obj\Debug\net8.0\Alunos.Plataforma.Domain.csproj.CoreCompileInputs.cache
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\obj\Debug\net8.0\Alunos.Plataforma.Domain.dll
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\obj\Debug\net8.0\refint\Alunos.Plataforma.Domain.dll
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\obj\Debug\net8.0\Alunos.Plataforma.Domain.pdb
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Domain\obj\Debug\net8.0\ref\Alunos.Plataforma.Domain.dll

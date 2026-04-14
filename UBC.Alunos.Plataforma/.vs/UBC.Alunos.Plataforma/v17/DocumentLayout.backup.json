@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\UBC.Alunos.Plataforma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C13AC66-9B39-4470-BAD0-BC25ACB57F29}|Alunos.Plataforma.Domain\\Alunos.Plataforma.Domain.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.domain\\entities\\students\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C13AC66-9B39-4470-BAD0-BC25ACB57F29}|Alunos.Plataforma.Domain\\Alunos.Plataforma.Domain.csproj|solutionrelative:alunos.plataforma.domain\\entities\\students\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C78115F-E955-4B9A-87C2-BA1978C145FC}|Alunos.Plataforma.Application\\Alunos.Plataforma.Application.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.application\\implementations\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C78115F-E955-4B9A-87C2-BA1978C145FC}|Alunos.Plataforma.Application\\Alunos.Plataforma.Application.csproj|solutionrelative:alunos.plataforma.application\\implementations\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|solutionrelative:alunos.plataforma.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|solutionrelative:alunos.plataforma.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DD02072-3D90-4094-9359-CDFE2F8EFA37}|Alunos.Plataforma.Infrastructure\\Alunos.Plataforma.Infrastructure.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.infrastructure\\data\\students.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4DD02072-3D90-4094-9359-CDFE2F8EFA37}|Alunos.Plataforma.Infrastructure\\Alunos.Plataforma.Infrastructure.csproj|solutionrelative:alunos.plataforma.infrastructure\\data\\students.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C13AC66-9B39-4470-BAD0-BC25ACB57F29}|Alunos.Plataforma.Domain\\Alunos.Plataforma.Domain.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.domain\\dto\\studentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C13AC66-9B39-4470-BAD0-BC25ACB57F29}|Alunos.Plataforma.Domain\\Alunos.Plataforma.Domain.csproj|solutionrelative:alunos.plataforma.domain\\dto\\studentmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C13AC66-9B39-4470-BAD0-BC25ACB57F29}|Alunos.Plataforma.Domain\\Alunos.Plataforma.Domain.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.domain\\dto\\studentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C13AC66-9B39-4470-BAD0-BC25ACB57F29}|Alunos.Plataforma.Domain\\Alunos.Plataforma.Domain.csproj|solutionrelative:alunos.plataforma.domain\\dto\\studentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C13AC66-9B39-4470-BAD0-BC25ACB57F29}|Alunos.Plataforma.Domain\\Alunos.Plataforma.Domain.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.domain\\dto\\studentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C13AC66-9B39-4470-BAD0-BC25ACB57F29}|Alunos.Plataforma.Domain\\Alunos.Plataforma.Domain.csproj|solutionrelative:alunos.plataforma.domain\\dto\\studentrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|solutionrelative:alunos.plataforma.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.api\\filters\\loggingexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|solutionrelative:alunos.plataforma.api\\filters\\loggingexceptionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D12D92-F5D5-48EE-9111-30E609915CB0}|Alunos.Plataforma.Validations\\Alunos.Plataforma.Validations.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.validations\\implementations\\validationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5D12D92-F5D5-48EE-9111-30E609915CB0}|Alunos.Plataforma.Validations\\Alunos.Plataforma.Validations.csproj|solutionrelative:alunos.plataforma.validations\\implementations\\validationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279B6CE6-F437-4C52-A2C2-A2F8853B1439}|Alunos.Plataforma.API\\Alunos.Plataforma.API.csproj|solutionrelative:alunos.plataforma.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5D12D92-F5D5-48EE-9111-30E609915CB0}|Alunos.Plataforma.Validations\\Alunos.Plataforma.Validations.csproj|c:\\projetos\\ubc.alunos.plataforma\\alunos.plataforma.validations\\validations\\studentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5D12D92-F5D5-48EE-9111-30E609915CB0}|Alunos.Plataforma.Validations\\Alunos.Plataforma.Validations.csproj|solutionrelative:alunos.plataforma.validations\\validations\\studentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentMapper.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Domain\\Dto\\StudentMapper.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.Domain\\Dto\\StudentMapper.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Domain\\Dto\\StudentMapper.cs",
+              "RelativeToolTip": "Alunos.Plataforma.Domain\\Dto\\StudentMapper.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T18:13:51.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentResponseDto.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Domain\\Dto\\StudentResponseDto.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.Domain\\Dto\\StudentResponseDto.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Domain\\Dto\\StudentResponseDto.cs",
+              "RelativeToolTip": "Alunos.Plataforma.Domain\\Dto\\StudentResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T18:13:28.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentRequestDto.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Domain\\Dto\\StudentRequestDto.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.Domain\\Dto\\StudentRequestDto.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Domain\\Dto\\StudentRequestDto.cs",
+              "RelativeToolTip": "Alunos.Plataforma.Domain\\Dto\\StudentRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T18:05:38.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Domain\\Entities\\Students\\Student.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.Domain\\Entities\\Students\\Student.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Domain\\Entities\\Students\\Student.cs*",
+              "RelativeToolTip": "Alunos.Plataforma.Domain\\Entities\\Students\\Student.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T17:42:23.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Program.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.API\\Program.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Program.cs",
+              "RelativeToolTip": "Alunos.Plataforma.API\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T17:01:57.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoggingExceptionFilter.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Filters\\LoggingExceptionFilter.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.API\\Filters\\LoggingExceptionFilter.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Filters\\LoggingExceptionFilter.cs",
+              "RelativeToolTip": "Alunos.Plataforma.API\\Filters\\LoggingExceptionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T17:02:25.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Application\\Implementations\\StudentService.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.Application\\Implementations\\StudentService.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Application\\Implementations\\StudentService.cs",
+              "RelativeToolTip": "Alunos.Plataforma.Application\\Implementations\\StudentService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:55:19.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ValidationFactory.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Validations\\Implementations\\ValidationFactory.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.Validations\\Implementations\\ValidationFactory.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Validations\\Implementations\\ValidationFactory.cs",
+              "RelativeToolTip": "Alunos.Plataforma.Validations\\Implementations\\ValidationFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:56:06.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.API\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Alunos.Plataforma.API\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:55:14.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Alunos.Plataforma.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T19:19:08.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "students.csv",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Infrastructure\\Data\\students.csv",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.Infrastructure\\Data\\students.csv",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Infrastructure\\Data\\students.csv",
+              "RelativeToolTip": "Alunos.Plataforma.Infrastructure\\Data\\students.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-04-14T18:40:46.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Alunos.Plataforma.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T17:55:40.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentValidator.cs",
+              "DocumentMoniker": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Validations\\Validations\\StudentValidator.cs",
+              "RelativeDocumentMoniker": "Alunos.Plataforma.Validations\\Validations\\StudentValidator.cs",
+              "ToolTip": "C:\\Projetos\\UBC.Alunos.Plataforma\\Alunos.Plataforma.Validations\\Validations\\StudentValidator.cs",
+              "RelativeToolTip": "Alunos.Plataforma.Validations\\Validations\\StudentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:54:05.395Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

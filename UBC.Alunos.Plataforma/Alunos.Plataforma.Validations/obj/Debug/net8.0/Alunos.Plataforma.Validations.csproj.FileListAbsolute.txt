@@ -1,0 +1,15 @@
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\bin\Debug\net8.0\Alunos.Plataforma.Validations.deps.json
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\bin\Debug\net8.0\Alunos.Plataforma.Validations.dll
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\bin\Debug\net8.0\Alunos.Plataforma.Validations.pdb
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\bin\Debug\net8.0\Alunos.Plataforma.Domain.dll
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\bin\Debug\net8.0\Alunos.Plataforma.Domain.pdb
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\Alunos.Plataforma.Validations.csproj.AssemblyReference.cache
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\Alunos.Plataforma.Validations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\Alunos.Plataforma.Validations.AssemblyInfoInputs.cache
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\Alunos.Plataforma.Validations.AssemblyInfo.cs
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\Alunos.Plataforma.Validations.csproj.CoreCompileInputs.cache
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\Alunos.P.4258BA21.Up2Date
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\Alunos.Plataforma.Validations.dll
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\refint\Alunos.Plataforma.Validations.dll
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\Alunos.Plataforma.Validations.pdb
+C:\Projetos\UBC.Alunos.Plataforma\Alunos.Plataforma.Validations\obj\Debug\net8.0\ref\Alunos.Plataforma.Validations.dll
